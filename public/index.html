@@ -359,13 +359,24 @@
       <div class="logo-icon">📡</div>
       <div class="logo-text">Wi<span>Fi</span>Scan</div>
     </div>
-    <button id="btn-scan" onclick="doScan()">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/>
-        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
-      </svg>
-      Scansiona
-    </button>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <a href="/qr" title="Apri sul cellulare" style="
+        display:flex;align-items:center;justify-content:center;
+        width:36px;height:36px;border-radius:50%;
+        background:rgba(255,255,255,.07);border:1px solid var(--border);
+        text-decoration:none;font-size:18px;transition:background .2s;
+      " onmouseover="this.style.background='rgba(255,255,255,.13)'"
+         onmouseout="this.style.background='rgba(255,255,255,.07)'">
+        📱
+      </a>
+      <button id="btn-scan" onclick="doScan()">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/>
+          <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+        </svg>
+        Scansiona
+      </button>
+    </div>
   </header>
 
   <div class="body">
