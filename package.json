@@ -1,0 +1,14 @@
+{
+  "name": "wifi-scan",
+  "version": "1.0.0",
+  "description": "Mobile-style web app to scan Wi-Fi networks and estimate distance from access points",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-wifi": "^2.0.16"
+  }
+}
